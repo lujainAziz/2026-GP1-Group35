@@ -77,8 +77,8 @@ CLASSTYPE_TEXT = {
         "A device did something that many networks do not allow, such as using file-sharing, chat or game apps, or sending passwords or other private information in a way others could read. This is not always an attack, but it can put privacy or security at risk. Check that it is expected on this device.",
     ),
     "attempted-recon": (
-        "Attempt to learn about a device",
-        "Someone tried to learn about a device, such as what it runs. This is often an early step before an attack. Make sure the device's software is updated.",
+        "Possible attempt to learn about a device",
+        "Traffic matched a pattern used to learn about a device, such as what it runs. This is often an early step before an attack. Make sure the device's software is updated.",
     ),
     "web-application-activity": (
         "Use of a website with known weaknesses",
@@ -149,8 +149,8 @@ CLASSTYPE_TEXT = {
         "The traffic suggests someone may have gotten into a device. Check the device right away and change its passwords.",
     ),
     "default-login-attempt": (
-        "Sign-in attempt with a device's original password",
-        "Someone tried to sign in using the password a device came with when it was bought. Change the original passwords on all your devices.",
+        "Possible sign-in with a device's original password",
+        "Traffic matched a sign-in using the password a device came with when it was bought. Change the original passwords on all your devices.",
     ),
     "successful-recon-largescale": (
         "Device revealed information useful to attackers",
@@ -196,8 +196,8 @@ RULE_GROUPS = (
         "A device tried to reach the remote sign-in feature of many other devices. Infected smart devices do this to spread. If this device started it, restart it, update it and change its password.",
     )),
     ((2010935, 2010937), (
-        "Attempt to reach a device's database feature",
-        "Someone tried to reach a database feature on a device. Scans do this to find weak devices. If you did not run a security scan, check the device.",
+        "Possible attempt to reach a device's database feature",
+        "Traffic matched a request to a database feature on a device. Scans do this to find weak devices. If you did not run a security scan, check the device.",
     )),
     ((2025890, 2029016, 2029028), (
         "Signs of harmful software for smart devices",
