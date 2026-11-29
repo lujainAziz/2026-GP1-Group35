@@ -9,7 +9,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-const _poleLabels = ['Attention', 'No attention', 'Trusted', 'Untrusted',
+const _poleLabels = ['Attention', 'No attention', 'Trusted', 'Unrecognized',
   'Online', 'Offline', 'Monitored', 'Not monitored'];
 
 final _button = find.byKey(const ValueKey('deviceFilterButton'));
@@ -218,7 +218,7 @@ void main() {
     expect(find.text('No devices found'), findsOneWidget);
     expect(find.text('No devices match the selected filters.'), findsOneWidget);
     expect(find.textContaining('No devices in'), findsNothing);
-    expect(find.textContaining('Untrusted'), findsNothing);
+    expect(find.textContaining('Unrecognized'), findsNothing);
     expect(find.textContaining('2 filters'), findsNothing);
   });
 
