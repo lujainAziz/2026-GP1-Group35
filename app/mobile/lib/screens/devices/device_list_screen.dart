@@ -29,7 +29,7 @@ extension FilterPoleX on FilterPole {
         FilterPole.attention => 'Attention',
         FilterPole.notAttention => 'No attention',
         FilterPole.trusted => 'Trusted',
-        FilterPole.untrusted => 'Untrusted',
+        FilterPole.untrusted => 'Unrecognized',
         FilterPole.online => 'Online',
         FilterPole.offline => 'Offline',
         FilterPole.monitored => 'Monitored',
