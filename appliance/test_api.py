@@ -1694,13 +1694,13 @@ class AlertEndpointTests(_SeededDBTest):
         self.assertEqual(source.classtype, "network-scan")
         self.assertEqual(source.category, "Detection of a Network Scan")
         self.assertEqual(source.device_role, "source")
-        self.assertEqual(target.display_title, "Attempt to attack a website")
+        self.assertEqual(target.display_title, "Request matching a website attack")
         self.assertEqual(target.device_role, "target")
         # Single-alert and per-device endpoints carry the same fields.
         one = api.get_alert(int(source.id), conn=self.conn)
         self.assertEqual((one.display_title, one.device_role), ("Network scan", "source"))
         dev = api.list_device_alerts("aa:bb:cc:dd:ee:ff", conn=self.conn, limit=200)
-        self.assertEqual([a.display_title for a in dev], ["Attempt to attack a website", "Network scan"])
+        self.assertEqual([a.display_title for a in dev], ["Request matching a website attack", "Network scan"])
 
     def test_rule_specific_text_overrides_classtype(self):
         self._schema()
