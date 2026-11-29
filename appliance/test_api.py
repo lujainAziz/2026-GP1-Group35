@@ -1711,7 +1711,7 @@ class AlertEndpointTests(_SeededDBTest):
             occurrence_count=1, last_event_time="2026-11-02T10:00:00",
             category="Detection of a Network Scan", classtype="network-scan")
         (a,) = api.list_alerts(conn=self.conn, limit=200)
-        self.assertEqual(a.display_title, "Attempt to reach a device's database feature")
+        self.assertEqual(a.display_title, "Possible attempt to reach a device's database feature")
         self.assertEqual(a.explanation, alert_text.RULE_TEXT[2010937][1])
         # The original rule name and classtype stay; the rule ID is not in user text.
         self.assertEqual(a.title, "ET SCAN Suspicious inbound to mySQL port 3306")

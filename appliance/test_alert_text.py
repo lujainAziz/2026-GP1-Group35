@@ -71,7 +71,7 @@ def test_alert_text_lookup_and_fallback():
 
 def test_rule_text_overrides_classtype():
     override = alert_text.RULE_TEXT[2010937]
-    assert override[0] == "Attempt to reach a device's database feature"
+    assert override[0] == "Possible attempt to reach a device's database feature"
     # The SID wins over the classtype, and over the fallback for an unknown one.
     assert alert_text.alert_text("network-scan", "ET SCAN X", 2010937) == override
     assert alert_text.alert_text(None, "ET SCAN X", 2010937) == override
