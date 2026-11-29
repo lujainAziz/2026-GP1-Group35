@@ -92,7 +92,7 @@ def test_iot23_review_rule_titles():
         2000348: "Connection to an old chat system",
         2027504: "Web request from a simple tool",
         2026897: "Contact with a link-tracking service",
-        2027339: "Device sent an attack aimed at routers",
+        2027339: "Request matching a router attack",
     }
     for sid, title in expected.items():
         assert alert_text.alert_text("trojan-activity", "ET X", sid)[0] == title

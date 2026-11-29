@@ -25,8 +25,8 @@ CLASSTYPE_TEXT = {
         "A device tried to reach an internet address known to control harmful software. This can happen after clicking a bad link, or if the device is infected. Scan a computer or phone; restart, update and change the password of a smart device.",
     ),
     "web-application-attack": (
-        "Attempt to attack a website",
-        "Someone sent a request that tries to break into a website or a device's settings page. If this device was the target, update its software. If it sent the request, scan a computer or phone; restart, update and change the password of a smart device.",
+        "Request matching a website attack",
+        "A request matched a pattern used to break into a website or a device's settings page. If this device was the target, update its software. If it sent the request, scan a computer or phone; restart, update and change the password of a smart device.",
     ),
     "misc-activity": (
         "Notable activity (often harmless)",
@@ -37,12 +37,12 @@ CLASSTYPE_TEXT = {
         "This traffic matches how harmful software talks to the computer that controls it. The device is likely infected. Disconnect it from the network if you can. Scan a computer or phone; restart, update and change the password of a smart device.",
     ),
     "exploit-kit": (
-        "Contact with a site that attacks devices",
+        "Contact with a site linked to attack tools",
         "A device tried to reach a website linked to tools that break into devices through old browsers or apps. Update the device's browser and apps.",
     ),
     "attempted-admin": (
-        "Attempt to take full control of a device",
-        "Someone tried to get full control of a device or one of its features. Make sure the device uses a strong password and updated software.",
+        "Possible attempt to take full control of a device",
+        "Traffic matched a pattern used to get full control of a device or one of its features. Make sure the device uses a strong password and updated software.",
     ),
     "social-engineering": (
         "Possible scam website",
@@ -61,8 +61,8 @@ CLASSTYPE_TEXT = {
         "A device tried to reach an address linked to organized hacking groups. Scan a computer or phone; restart, update and change the password of a smart device.",
     ),
     "attempted-user": (
-        "Attempt to get into a device",
-        "Someone tried to get into a device or one of its features. Make sure it uses a strong password and updated software.",
+        "Possible attempt to get into a device",
+        "Traffic matched a pattern used to get into a device or one of its features. Make sure it uses a strong password and updated software.",
     ),
     "pup-activity": (
         "Unwanted app activity",
@@ -93,8 +93,8 @@ CLASSTYPE_TEXT = {
         "This traffic matched a security rule that has no specific group. It is often harmless, but some of these rules look for signs of harmful software. Watch whether it keeps happening.",
     ),
     "attempted-dos": (
-        "Attempt to overload a device",
-        "There was an attempt to stop a device from working by flooding it with requests. If this device was the target and stopped responding, restart it.",
+        "Possible attempt to overload a device",
+        "Traffic matched a pattern used to stop a device from working by flooding it with requests. If this device was the target and stopped responding, restart it.",
     ),
     "not-suspicious": (
         "Normal activity (for your information)",
@@ -137,8 +137,8 @@ CLASSTYPE_TEXT = {
         "The traffic matches suspicious sign-in attempts or tools used to steal passwords. Make sure the device uses strong passwords.",
     ),
     "unsuccessful-user": (
-        "Failed attempt to get into a device",
-        "Someone tried to get into a device and failed. Keep the device's passwords strong.",
+        "Possible failed sign-in to a device",
+        "Traffic matched a failed attempt to sign in to a device. Keep the device's passwords strong.",
     ),
     "string-detect": (
         "Suspicious text in traffic",
@@ -212,8 +212,8 @@ RULE_GROUPS = (
         "A device reached a service that records the internet address of anyone who opens its links. Scam messages sometimes use it. If you did not expect this, do not open links from messages you do not trust.",
     )),
     ((2027339,), (
-        "Device sent an attack aimed at routers",
-        "A device sent a request that tries to use a known weakness in many routers and cameras. Infected smart devices do this to spread. Restart this device, update it and change its password.",
+        "Request matching a router attack",
+        "A device sent a request matching a known weakness in many routers and cameras. Infected smart devices send such requests to spread. Restart this device, update it and change its password.",
     )),
 )
 
